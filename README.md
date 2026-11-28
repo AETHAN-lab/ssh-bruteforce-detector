@@ -19,5 +19,5 @@ J'ai mis un fichier d'exemple "sample_auth.log" qui simule à la fois des connex
 
 1. **Cloner le dépôt :**
    ```bash
-   git clone [https://github.com/ton-pseudo/ssh-bruteforce-detector.git](https://github.com/ton-pseudo/ssh-bruteforce-detector.git)
+   git clone [https://github.com/AETHAN-lab/ssh-bruteforce-detector.git](https://github.com/AETHAN-lab/ssh-bruteforce-detector.git)
    cd ssh-bruteforce-detector
